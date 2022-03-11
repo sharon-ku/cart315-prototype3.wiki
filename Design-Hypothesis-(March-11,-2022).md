@@ -1,5 +1,3 @@
-Welcome to the cart315-prototype3 wiki!
-
 I wanted to create a silly game with a giant hand. With this prototype, I want to see how players interact with the hand's slapping effect and if they get surprised when they see how the hand affects other objects.
 
 I wanted to do more with this prototype, like introduce a greater variety of sound effects (especially with the buttons) and include a counter so that the player feels challenged. But given the time limit, this was what I was capable of accomplishing.
@@ -8,7 +6,7 @@ I wanted to do more with this prototype, like introduce a greater variety of sou
 
 Here are my questions for playtesters:
 
-1. How did you feel after playing this?
+1. What emotions did you feel while playing this?
 
 2. Did the moving and slapping controls make sense?
 
