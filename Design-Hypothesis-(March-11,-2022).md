@@ -12,7 +12,7 @@ Here are my questions for playtesters:
 
 2. Did the moving and slapping controls make sense?
 
-3. What do you think the goal of this game is?
+3. Since there is no predefined goal for the players, what actions did you do?
 
 4. What did you enjoy slapping the most? The least? Why?
 
