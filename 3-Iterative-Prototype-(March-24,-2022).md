@@ -8,6 +8,11 @@ I added several new interactions to test my hypothesis:
 - wandering cat that, when slapped, imposes dire consequences on the hand
 
 
+Here are some of the bugs/minor modifications I fixed based on feedback from the previous prototype:
+- Made sure hand does not fall behind the camera (made camera position relative to hand's position)
+- Increased hand movement speed
+- Decreased background music volume
+
 
 My playtest questions are as follows:
 
