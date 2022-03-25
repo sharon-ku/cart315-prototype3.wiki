@@ -65,11 +65,11 @@ The playtesters all agreed that the music and sound effects work. They feel that
 Yichen found that sound effects are interrupted when tap space bar too quickly. He suggested implementing a cooldown or better sound system to not cut off sound. Some playtesters mentioned a bug where pressing the spacebar while moving would lead to the hand falling behind the camera. 
 
 They generally want to see the prototype having more in it, such as:
-adding more events after slapping buttons
-clarifying what the game's purpose is
-adding levels to this game and making it harder as the player goes further
-drawing inspiration from a whack-a-mole game
-turning this into either a puzzle game, or a physics based game
+* adding more events after slapping buttons
+* clarifying what the game's purpose is
+* adding levels to this game and making it harder as the player goes further
+* drawing inspiration from a whack-a-mole game
+* turning this into either a puzzle game, or a physics based game
 
 
 # Future plans
