@@ -9,6 +9,8 @@ I added several new interactions to test my hypothesis:
 
 
 Here are some of the bugs/minor modifications I fixed based on feedback from the previous prototype:
+- Added ability to click to slap down
+- Added ability to move hand diagonally
 - Made sure hand does not fall behind the camera (made camera position relative to hand's position)
 - Increased hand movement speed
 - Decreased background music volume
