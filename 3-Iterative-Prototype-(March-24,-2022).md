@@ -1,12 +1,13 @@
-I decided to develop this prototype further by introducing mini-goals. From my last playtest responses, I discovered that the majority of the playtesters found that the scene I set up incites joy and childlike giddiness when paired with the giant hand control. I wanted to elaborate on these points by giving the objects more interactable characteristics beyond making sounds.
+I decided to develop this prototype further by introducing mini-goals. Based on my last playtest responses, I discovered that the playtesters were eager to see more objects and goals placed inside the scene. The majority of the playtesters found that the scene I set up incites joy and childlike giddiness when paired with the giant hand control. Therefore, I wanted to elaborate on these points by giving the objects more interactable characteristics beyond making sounds.
 
-Therefore, my hypothesis is: Can I embed another level of interactions on top of sound through the layout of my models---thus introducing subtle goals---all while maintaining the theme of joy, goofiness, and childhood exploration? 
+Therefore, my hypothesis is: Can I embed another layer of interactions on top of sound through the position of my models---thus introducing subtle goals---all while maintaining the theme of joy, goofiness, and childhood exploration? 
 
 I added several new interactions to test my hypothesis:
 - sleeping character where the slapping becomes covering a yawn
 - car that ends up on a road and driving away
-- wandering cat that, when slapped, imposes dire consequences on the hand
-
+- spike that, when hit with a tissue, turns into an egg
+- domino letters
+- cat that appears when high-fiving the yellow hand three times
 
 Here are some of the bugs/minor modifications I fixed based on feedback from the previous prototype:
 - Added ability to click to slap down
